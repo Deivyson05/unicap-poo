@@ -40,7 +40,7 @@ public class Filme {
     }
 
     public String toString() {
-        return titulo + " " + genero + " " + anoLancamento;
+        return this.titulo + " " + this.genero + " " + this.anoLancamento;
     }
 
 }
